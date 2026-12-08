@@ -1,0 +1,56 @@
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output and caches
+.next/
+out/
+build/
+dist/
+coverage/
+.turbo/
+.vercel/
+test-results/
+playwright-report/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Generated Prisma Client and local databases
+prisma/*.db
+prisma/*.db-journal
+/src/generated/prisma/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# Locally installed agent skill links
+/.agents/
+/.claude/
+/.windsurf/
+
+# Local credentials and user data exports
+/*-cookies.txt
+/active-users.csv
+/faculty-export.csv
+/filtered-export.csv
+/inactive-users.csv
+/search-export.csv
+/users-export.csv
